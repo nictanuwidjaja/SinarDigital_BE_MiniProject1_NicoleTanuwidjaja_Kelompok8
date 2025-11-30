@@ -1,0 +1,22 @@
+[
+    {
+        "id" : 1,
+        "name": "product 1",
+        "deskripsi": "deskripsi 1"
+    },
+    {
+        "id" : 2,
+        "name": "product 2",
+        "deskripsi": "deskripsi 2"
+    },
+    {
+        "id" : 3,
+        "name": "product 3",
+        "deskripsi": "deskripsi 3"
+    },
+    {
+        "id" : 4,
+        "name": "product 4",
+        "deskripsi": "deskripsi 4"
+    }
+]
